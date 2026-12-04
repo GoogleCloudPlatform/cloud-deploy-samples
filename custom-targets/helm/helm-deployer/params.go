@@ -72,7 +72,7 @@ func determineParams() (*params, error) {
 	tv, ok := os.LookupEnv(templateValidateEnvKey)
 	if ok {
 		var err error
-		templateLookup, err = strconv.ParseBool(tv)
+		templateValidate, err = strconv.ParseBool(tv)
 		if err != nil {
 			return nil, fmt.Errorf("failed to parse parameter %q: %v", templateValidateEnvKey, err)
 		}
